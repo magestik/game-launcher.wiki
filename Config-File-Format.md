@@ -7,14 +7,14 @@
 	[
 		{
 			"executable": "/path/to/game_optimized.bin",
-			"arguments": "--fullscreen",
+			"parameters": "--fullscreen",
 			"working_directory": "~/",
 			"required_cpu_features": ["SSE2"],
 			"required_libs": [],
 		},
 		{
 			"executable": "/path/to/game_default.bin",
-			"arguments": "--fullscreen",
+			"parameters": "--fullscreen",
 			"working_directory": "~/",
 			"required_cpu_features": [],
 			"required_libs": [],
