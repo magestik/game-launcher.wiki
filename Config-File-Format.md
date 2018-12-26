@@ -39,28 +39,7 @@ If the **splashscreen** is missing, or the file does not exist, the splashscreen
 
 The **icon** is optional (default icon from the system will be used if missing).
 
-# Requirements
-
-## CPU features
-
-<pre>
-{
-	"title": "My Game Title",
-	"splashscreen": "/path/to/splashscreen.png",
-	"icon": "/path/to/icon.png",
-	"configurations":
-	[
-		{
-			"executable": "/path/to/game_optimized.bin",
-			"required_cpu_features": [ "AVX2" ]
-		},
-		{
-			"executable": "/path/to/game_default.bin",
-			"required_cpu_features": []
-		}
-	]
-}
-</pre>
+# Detection
 
 ## Library detection
 
@@ -87,5 +66,25 @@ The **icon** is optional (default icon from the system will be used if missing).
 }
 </pre>
 
+## CPU features
+
+<pre>
+{
+	"title": "My Game Title",
+	"splashscreen": "/path/to/splashscreen.png",
+	"icon": "/path/to/icon.png",
+	"configurations":
+	[
+		{
+			"executable": "/path/to/game_optimized.bin",
+			"required_cpu_features": [ "AVX2" ]
+		},
+		{
+			"executable": "/path/to/game_default.bin",
+			"required_cpu_features": []
+		}
+	]
+}
+</pre>
 
 When there is more than one configuration, the first one that matches the requirements will be used. Hence it is recommended to provide a default configuration with minimum requirements.
