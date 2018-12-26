@@ -39,7 +39,9 @@ If the **splashscreen** is missing, or the file does not exist, the splashscreen
 
 The **icon** is optional (default icon from the system will be used if missing).
 
-# CPU features detection
+# Requirements
+
+## CPU features
 
 <pre>
 {
@@ -60,9 +62,7 @@ The **icon** is optional (default icon from the system will be used if missing).
 }
 </pre>
 
-When there is more than one configuration, the first one that matches the requirements will be used. Hence it is recommended to provide a default configuration with minimum requirements.
-
-# Library detection
+## Library detection
 
 <pre>
 {
@@ -87,4 +87,5 @@ When there is more than one configuration, the first one that matches the requir
 }
 </pre>
 
-This can of course be mixed with CPU features detection.
+
+When there is more than one configuration, the first one that matches the requirements will be used. Hence it is recommended to provide a default configuration with minimum requirements.
