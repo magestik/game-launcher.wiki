@@ -1,5 +1,5 @@
 
-Launch the game through the provided executable, passing your configuration file as an argument :
+Launch the game through the provided executable, passing your [settings file](Settings-File-Format) as an argument :
 
 `GameLauncher /path/to/MyGameSettings.json`
 
