@@ -41,7 +41,7 @@ If the **splashscreen** element is missing, no window will be displayed but the 
 
 The **title** is not mandatory but it is highly recommended because it will be empty otherwise.
 
-The **background** is currently mandatory, otherwise no splashscreen will be shown.
+The **background** is not mandatory. The splashscreen windows size is computed from this background image. In case it is not specified (or if the file is missing) the window will be completely black and the window size will use default values (640x480).
 
 The **animation** is optional and should point to a [lottie file](https://lottiefiles.com/).
 
