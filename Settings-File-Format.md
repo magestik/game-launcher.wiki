@@ -53,9 +53,13 @@ The **icon** is optional (default icon from the system will be used if missing).
 
 <pre>
 {
-	"title": "My Game Title",
-	"splashscreen": "/path/to/splashscreen.png",
-	"icon": "/path/to/icon.png",
+	"splashscreen":
+	{
+		"title": "My Game Title",
+		"splashscreen": "/path/to/splashscreen.png",
+		"animation": "/path/to/lottie.json",
+		"icon": "/path/to/icon.png",
+	},
 	"configurations":
 	[
 		{
@@ -78,9 +82,13 @@ The **icon** is optional (default icon from the system will be used if missing).
 
 <pre>
 {
-	"title": "My Game Title",
-	"splashscreen": "/path/to/splashscreen.png",
-	"icon": "/path/to/icon.png",
+	"splashscreen":
+	{
+		"title": "My Game Title",
+		"splashscreen": "/path/to/splashscreen.png",
+		"animation": "/path/to/lottie.json",
+		"icon": "/path/to/icon.png",
+	},
 	"configurations":
 	[
 		{
