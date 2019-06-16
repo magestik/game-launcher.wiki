@@ -19,9 +19,13 @@ The game will be executed with the specified **parameters** (optional) in the co
 
 <pre>
 {
-	"title": "My Game Title",
-	"splashscreen": "/path/to/splashscreen.png",
-	"icon": "/path/to/icon.png",
+	"splashscreen":
+	{
+		"title": "My Game Title",
+		"splashscreen": "/path/to/splashscreen.png",
+		"animation": "/path/to/lottie.json",
+		"icon": "/path/to/icon.png",
+	},
 	"configurations":
 	[
 		{
@@ -33,9 +37,13 @@ The game will be executed with the specified **parameters** (optional) in the co
 }
 </pre>
 
+If the **splashscreen** element is missing, no window will be displayed but the game will still launch correctly. This is useful for games that want to use the detection mechanism provided but don't need a splashscreen (maybe because the game is loading really fast).
+
 The **title** is not mandatory but it is highly recommended because it will be empty otherwise.
 
-If the **splashscreen** is missing, or the file does not exist, the splashscreen window will not be displayed but the game will still launch correctly. This is useful for games that want to use the detection mechanism provided but don't need a splashscreen (maybe because the game is loading really fast).
+The **background** is currently mandatory, otherwise no splashscreen will be shown.
+
+The **animation** is optional and should point to a [lottie file](https://lottiefiles.com/).
 
 The **icon** is optional (default icon from the system will be used if missing).
 
